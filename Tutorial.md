@@ -1,4 +1,4 @@
-# How to use the Replace Token VSTS task
+# How to use the Replace Token task
 This page will show you how you can use the `Replace Token` task in your deployment.
 
 ## Context
@@ -43,7 +43,7 @@ The `web.config` file must look like this:
   </system.web>
 </configuration>
 ```
-And we will declare the following variables at the environment scope in the VSTS release definition:
+And we will declare the following variables at the environment scope in the VSTS/TFS release definition:
 * database.server
 * database.name
 * database.user
@@ -83,10 +83,10 @@ This transformation file will:
 * replace the environment app setting with a tokenized value
 * remove the debug attribute.
 
-To be able to apply XDT transformations during a build or release in VSTS you can use my [XDT Transform](https://marketplace.visualstudio.com/items?itemName=qetza.xdttransform) task.
+To be able to apply XDT transformations during a build or release in VSTS/TFS you can use my [XDT Transform](https://marketplace.visualstudio.com/items?itemName=qetza.xdttransform) task.
 
-# Configure VSTS release definition
-Let's see how this all fit together in a VSTS release definition assuming you have the `web.config` and `web.release.config` files in your build artifact.
+# Configure VSTS/TFS release definition
+Let's see how this all fit together in a release definition assuming you have the `web.config` and `web.release.config` files in your build artifact.
 
 1. Create a release definition and add your build artifact.
 2. Create your first environment.
